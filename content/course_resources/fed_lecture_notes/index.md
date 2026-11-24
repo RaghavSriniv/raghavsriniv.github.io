@@ -22,7 +22,6 @@ Lecture notes for Financial Economic Dynamics (FED), University of Galway, 2026-
 - [Endogeneity of Risk: Kalecki's Principle of Increasing Risk]({{< pdf "kalecki_lecture1_slides.pdf" >}})
 - [Leverage and Two Interest Rates: The Failure of Tobin's Separation Theorem]({{< pdf "leverage_two_rates_slides.pdf" >}})
 - [Tobin versus Kalecki: Handout]({{< pdf "tobin_vs_kalecki_handout.pdf" >}})
-- [Minsky's Financial Instability Hypothesis: Hedged, Speculative and Ponzi Finance, and Why Stability Is Destabilizing]({{< pdf "minsky_fih_slides.pdf" >}})
 
 <!--
 To add a new week's notes once you have the PDF file:
