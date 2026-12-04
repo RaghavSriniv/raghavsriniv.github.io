@@ -107,7 +107,7 @@
             {{ $img := $.Resources.GetMatch .image }}
             {{ with $img }}
               {{ if $pcLink }}<a href="{{ $pcLink }}" target="_blank" rel="noopener">{{ end }}
-              <img src="{{ .RelPermalink }}" alt="Podcast thumbnail" class="rounded shadow w-full max-w-full h-auto">
+              <img src="{{ .RelPermalink }}" alt="Featured article" class="rounded shadow w-full max-w-full h-auto">
               {{ if $pcLink }}</a>{{ end }}
             {{ end }}
           </div>

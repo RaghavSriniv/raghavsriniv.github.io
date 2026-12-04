@@ -17,13 +17,11 @@ params:
   side_talks: talks_in_pub
   side_talks_from_year: 2026
   podcast_image:
-    image: podcast_thumbnail.jpg
-    link: "https://www.youtube.com/watch?v=OkqtgYdBw-U&list=PLdGcLLmYFpoc"
+    image: social_europe.jpg
+    link: "https://www.socialeurope.eu/spain-voted-on-rents-and-the-right-won-on-migration"
   side_images:
     title: "Featured Publications"
     images:
-      - image: social_europe.jpg
-        link: "https://www.socialeurope.eu/spain-voted-on-rents-and-the-right-won-on-migration"
       - image: india_forum.jpg
         link: "https://www.theindiaforum.in/forum/indias-economic-problems-arent-about-currency-or-gold-its-about-ai"
       - image: scroll.jpg
