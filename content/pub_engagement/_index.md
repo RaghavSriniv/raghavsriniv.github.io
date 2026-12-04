@@ -16,12 +16,11 @@ params:
   # Recent talks also shown in a left-hand column (like "Conference papers (recent)" on the Research page)
   side_talks: talks_in_pub
   side_talks_from_year: 2026
-  podcast_image:
-    image: social_europe.jpg
-    link: "https://www.socialeurope.eu/spain-voted-on-rents-and-the-right-won-on-migration"
   side_images:
     title: "Featured Publications"
     images:
+      - image: social_europe.jpg
+        link: "https://www.socialeurope.eu/spain-voted-on-rents-and-the-right-won-on-migration"
       - image: india_forum.jpg
         link: "https://www.theindiaforum.in/forum/indias-economic-problems-arent-about-currency-or-gold-its-about-ai"
       - image: scroll.jpg

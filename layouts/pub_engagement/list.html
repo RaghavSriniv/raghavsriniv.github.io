@@ -114,9 +114,9 @@
           {{ end }}
 
           {{ with .Params.side_images }}
-          <div class="hbb-nudge-down hbb-col-fixed-lg">
-            <div class="hbb-heading-sm">{{ .title | default "Featured In" }}</div>
-            <div class="flex flex-col gap-6">
+          <div class="hbb-col-fixed-lg">
+            <div class="hbb-talks-col-top text-base font-bold">{{ .title | default "Featured In" }}</div>
+            <div class="mt-4 flex flex-col gap-6">
               {{ range .images }}
               {{ $item := . }}
               {{ $img := $.Resources.GetMatch $item.image }}
