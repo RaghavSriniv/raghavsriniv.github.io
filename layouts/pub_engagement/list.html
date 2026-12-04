@@ -114,19 +114,21 @@
           {{ end }}
 
           {{ with .Params.side_images }}
-          <div class="hbb-col-fixed-lg">
+          <div class="hbb-conf-col hbb-feat-col">
             <div class="hbb-talks-col-top text-base font-bold">{{ .title | default "Featured In" }}</div>
-            <div class="mt-4 flex flex-col gap-6">
-              {{ range .images }}
-              {{ $item := . }}
-              {{ $img := $.Resources.GetMatch $item.image }}
-              {{ with $img }}
-                {{ if $item.link }}<a href="{{ $item.link }}" target="_blank" rel="noopener">{{ end }}
-                <img src="{{ .RelPermalink }}" alt="" class="rounded shadow w-full max-w-full h-auto">
-                {{ if $item.link }}</a>{{ end }}
-              {{ end }}
-              {{ end }}
+            {{ range .images }}
+            {{ $item := . }}
+            {{ $img := $.Resources.GetMatch $item.image }}
+            {{ with $img }}
+            {{ with $item.name }}<div class="hbb-conf-heading mt-8 sm:mt-10">{{ . }}</div>{{ end }}
+            <div class="mt-4">
+              <a class="pub-list-item hbb-side-card hbb-feat-card" href="{{ $item.link }}" target="_blank" rel="noopener">
+                {{ with $item.date }}<div class="hbb-caption-xs-bold mb-2">{{ . }}</div>{{ end }}
+                <img src="{{ .RelPermalink }}" alt="{{ $item.name }}" class="hbb-feat-thumb">
+              </a>
             </div>
+            {{ end }}
+            {{ end }}
           </div>
           {{ end }}
         </aside>
