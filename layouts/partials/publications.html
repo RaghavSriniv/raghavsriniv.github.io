@@ -78,14 +78,14 @@
 					{{ partial "list_authors.html" . }}
 					
 					({{ $element.date }}).
-					{{ if $element.praise }}
+					{{ if or $element.praise $element.praises }}
 					<span class="hbb-tooltip-trigger">
 						{{ if $element.link}}
 							<a class="underline" href="{{ $element.link}}" target="blank">{{ $element.title }}</a>.
 						{{ else }}
 							{{ $element.title}}.
 						{{ end }}
-						<span class="hbb-tooltip-content">&ldquo;{{ $element.praise }}&rdquo; — <span class="hbb-praise-author">{{ $element.praise_author }}</span></span>
+						<span class="hbb-tooltip-content">{{ with $element.praise }}<span class="hbb-praise-item">&ldquo;{{ . }}&rdquo; — <span class="hbb-praise-author">{{ $element.praise_author }}</span></span>{{ end }}{{ range $element.praises }}<span class="hbb-praise-item">&ldquo;{{ .text }}&rdquo; — <span class="hbb-praise-author">{{ .author }}</span></span>{{ end }}</span>
 					</span>
 					{{ else }}
 						{{ if $element.link}}

@@ -330,3 +330,7 @@
   object-fit: cover;
   border-radius: 0.3rem;
 }
+
+/* Book praise tooltip: several endorsements, one per paragraph */
+.hbb-praise-item { display: block; }
+.hbb-praise-item + .hbb-praise-item { margin-top: 0.75rem; }
