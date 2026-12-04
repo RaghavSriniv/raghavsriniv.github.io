@@ -22,6 +22,8 @@ params:
   side_images:
     title: "Featured Publications"
     images:
+      - image: social_europe.jpg
+        link: "https://www.socialeurope.eu/spain-voted-on-rents-and-the-right-won-on-migration"
       - image: india_forum.jpg
         link: "https://www.theindiaforum.in/forum/indias-economic-problems-arent-about-currency-or-gold-its-about-ai"
       - image: scroll.jpg
