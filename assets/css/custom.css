@@ -375,7 +375,7 @@
 /* Home hero: "New book" card under the bio text */
 .hbb-hero-book {
   display: flex; align-items: center; gap: 1rem;
-  margin-top: 1.5rem; padding: 0.75rem 1rem;
+  margin-top: 2rem; padding: 0.75rem 1rem;
   max-width: 34rem;
   border: 1px solid rgba(255, 255, 255, 0.18);
   border-left: 3px solid rgb(var(--color-primary-400));
