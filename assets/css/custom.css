@@ -371,3 +371,23 @@
 .hbb-latest-quote { font-size: 0.85rem; font-style: italic; margin-top: 0.5rem; color: rgb(75, 85, 99); }
 .dark .hbb-latest-meta, .dark .hbb-latest-quote { color: rgb(156, 163, 175); }
 @media (max-width: 520px) { .hbb-latest-book { flex-direction: column; align-items: flex-start; } }
+
+/* Home hero: "New book" card under the bio text */
+.hbb-hero-book {
+  display: flex; align-items: center; gap: 1rem;
+  margin-top: 1.5rem; padding: 0.75rem 1rem;
+  max-width: 34rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-left: 3px solid rgb(var(--color-primary-400));
+  border-radius: 0.5rem;
+  background: rgba(255, 255, 255, 0.06);
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.hbb-hero-book:hover { background: rgba(255, 255, 255, 0.12); transform: translateY(-1px); }
+.hbb-hero-book-cover { width: 3.25rem; height: auto; border-radius: 0.15rem; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5); flex-shrink: 0; }
+.hbb-hero-book-text { display: flex; flex-direction: column; min-width: 0; }
+.hbb-hero-book-kicker { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(var(--color-primary-300)); }
+.hbb-hero-book-title { font-size: 0.95rem; font-weight: 600; line-height: 1.3; color: #fff; margin-top: 0.15rem; }
+.hbb-hero-book-meta { font-size: 0.8rem; color: rgb(209, 213, 219); margin-top: 0.15rem; }
+.hbb-hero-book-arrow { margin-left: auto; padding-left: 0.5rem; font-size: 1.1rem; color: rgb(var(--color-primary-300)); }

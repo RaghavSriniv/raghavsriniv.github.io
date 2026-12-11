@@ -13,6 +13,12 @@ sections:
     content:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
+      latest_book:
+        label: "New book"
+        title: "Violence Against Women and the Economy: Economic and Social Implications"
+        meta: "with Nata Duvvury and Stacey Scriver · Routledge, 2026"
+        cover: "/uploads/books/vaw_cover.jpg"
+        link: "https://www.routledge.com/Violence-Against-Women-and-the-Economy-Economic-and-Social-Implications/Duvvury-Raghavendran-Scriver/p/book/9781032776897"
       text: ""
       # Show a call-to-action button under your biography? (optional)
       # button:
@@ -30,24 +36,6 @@ sections:
           size: cover
           position: center
           parallax: false
-  - block: markdown
-    id: latest-book
-    content:
-      title: ''
-      text: |-
-        <div class="hbb-latest-book">
-          <a href="https://www.routledge.com/Violence-Against-Women-and-the-Economy-Economic-and-Social-Implications/Duvvury-Raghavendran-Scriver/p/book/9781032776897" target="_blank" rel="noopener"><img src="/uploads/books/vaw_cover.jpg" alt="Cover of Violence Against Women and the Economy" class="hbb-latest-cover"></a>
-          <div>
-            <div class="hbb-latest-kicker">Latest book</div>
-            <div class="hbb-latest-title"><a href="https://www.routledge.com/Violence-Against-Women-and-the-Economy-Economic-and-Social-Implications/Duvvury-Raghavendran-Scriver/p/book/9781032776897" target="_blank" rel="noopener">Violence Against Women and the Economy: Economic and Social Implications</a></div>
-            <div class="hbb-latest-meta">Nata Duvvury, Srinivas Raghavendra and Stacey Scriver · Routledge, 2026</div>
-            <div class="hbb-latest-quote">&ldquo;A comprehensive volume on how violence against women impacts countries' economies and hinders development.&rdquo; — Silvana Tapia Tapia, Birmingham Law School</div>
-          </div>
-        </div>
-    design:
-      columns: '1'
-      spacing:
-        padding: ['3rem', 0, '1rem', 0]
   - block: markdown
     content:
       title: 'Public Engagement'
