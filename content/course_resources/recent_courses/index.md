@@ -25,35 +25,3 @@ draft: false
   <li><a class="hbb-clist-title hbb-course-link" href="{{< pdf "philosophy_methodology_macro_paradoxes_slides.pdf" >}}" target="_blank" rel="noopener">Philosophy and Methodology of Macroeconomics through Five Paradoxes</a>
     <span class="hbb-clist-sub"><span class="hbb-clist-flag">Special Lecture</span> · PhD in Economics and Social Sciences · November 2026</span></li>
 </ul>
-
-### Past courses
-
-
-#### Undergraduate
-
-- Advanced Economic Theory
-- Comparative Economic Thought
-- International Monetary Economics
-- Macroeconomics and Public Policy
-- Mathematics for Economics
-- Modelling, Analysis and Simulation
-- Money and Banking
-- Principles of Economics
-- Quantitative Methods for Economics
-- Seminar in Financial Economics
-- Topics in Macroeconomic Theory
-
-#### Postgraduate
-
-- International Monetary Economics
-- Macroeconomic Theory and Policy
-- Quantitative Methods in Finance
-- Seminar in Financial Economics
-
-#### PhD
-
-- Research Seminar in Macroeconomics
-
-
-
-
