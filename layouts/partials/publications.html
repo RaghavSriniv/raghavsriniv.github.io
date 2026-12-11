@@ -72,7 +72,27 @@
 			<div class="mt-8 sm:mt-10 container max-w-3xl w-full">
 				<div class="flex flex-col space-y-3">
 					<!-- Each pub-item -->
-				{{ range $element := sort $publications.books "weight" }}
+				<div class="hbb-book-grid">
+				{{ range $element := sort $publications.books "weight" }}{{ if $element.cover }}
+				<div class="hbb-book-card hbb-pub-text">
+					<a href="{{ $element.link }}" target="_blank" rel="noopener" class="flex-shrink-0"><img src="{{ $element.cover | relURL }}" alt="Cover of {{ $element.title }}" class="hbb-book-cover"></a>
+					<div class="min-w-0">
+						{{ partial "list_authors.html" . }} ({{ $element.date }}).
+						{{ if or $element.praise $element.praises }}
+					<span class="hbb-tooltip-trigger">
+						{{ if $element.link}}<a class="underline" href="{{ $element.link}}" target="blank">{{ $element.title }}</a>.{{ else }}{{ $element.title}}.{{ end }}
+						<span class="hbb-tooltip-content">{{ with $element.praise }}<span class="hbb-praise-item">&ldquo;{{ . }}&rdquo; — <span class="hbb-praise-author">{{ $element.praise_author }}</span></span>{{ end }}{{ range $element.praises }}<span class="hbb-praise-item">&ldquo;{{ .text }}&rdquo; — <span class="hbb-praise-author">{{ .author }}</span></span>{{ end }}</span>
+					</span>
+					{{ else }}
+						{{ if $element.link}}<a class="underline" href="{{ $element.link}}" target="blank">{{ $element.title }}</a>.{{ else }}{{ $element.title}}.{{ end }}
+					{{ end }}
+						{{ $element.publication }}.
+						{{ if or $element.praise $element.praises }}<div class="hbb-book-hint">Hover over the title for endorsements</div>{{ end }}
+					</div>
+				</div>
+				{{ end }}{{ end }}
+				</div>
+				{{ range $element := sort $publications.books "weight" }}{{ if not $element.cover }}
 				<div class="pub-list-item view-citation hbb-pub-text" style="margin-bottom: 1rem;">
 					
 					{{ partial "list_authors.html" . }}
@@ -97,7 +117,7 @@
 					{{ end }}
 					{{ $element.publication }}.
 				</div>
-				{{ end }}
+				{{ end }}{{ end }}
 				</div>
 			</div>
 		</div>
