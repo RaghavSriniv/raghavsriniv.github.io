@@ -67,12 +67,14 @@ draft: false
 ### Networks and professional service
 
 <ul class="hbb-clist">
-  <li><span class="hbb-clist-title">Founder, Development Macroeconomics (DevMac) Network</span>
-    <span class="hbb-clist-sub">India</span></li>
+  <li><span class="hbb-clist-title">Founder, Development Macroeconomics Research Network (India)</span>
+    <span class="hbb-clist-sub">DevMac</span></li>
   <li><span class="hbb-clist-title">Management Committee, COST Action KNOWeSCAPE</span>
     <span class="hbb-clist-sub">"Economy as an evolving complex adaptive system" · 2013–17</span></li>
   <li><span class="hbb-clist-title">Referee</span>
     <span class="hbb-clist-sub"><em>Feminist Economics</em>, <em>Metroeconomica</em>, <em>Structural Change and Economic Dynamics</em>, <em>Journal of International Development</em>, <em>Physica A</em>, and others</span></li>
   <li><span class="hbb-clist-title">Member</span>
-    <span class="hbb-clist-sub">European Association for Evolutionary Political Economy (EAEPE); International Association for Feminist Economics (IAFFE)</span></li>
+    <span class="hbb-clist-sub"><a href="https://eaepe.org" target="_blank" rel="noopener">European Association for Evolutionary Political Economy (EAEPE)</a>; <a href="https://postkeynesian.net" target="_blank" rel="noopener">Post-Keynesian Economics Society (PKES)</a>; International Association for Feminist Economics (IAFFE)</span></li>
+  <li><span class="hbb-clist-title">External member, Structuralist Developmental Macroeconomics Research Group</span>
+    <span class="hbb-clist-sub"><a href="https://sdmacroeconomics.com/sobre/" target="_blank" rel="noopener">University of Brasília, Brazil</a> · 2023–</span></li>
 </ul>
