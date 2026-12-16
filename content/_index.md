@@ -37,24 +37,37 @@ sections:
           position: center
           parallax: false
   - block: markdown
+    id: latest
     content:
-      title: 'Public Engagement'
-      subtitle: 'Writing on macroeconomics for a broader audience'
+      title: 'Latest'
       text: |-
-        Alongside my academic research, I demystify macroeconomic ideas for general audiences through Indian and Irish media, and via podcasts such as [*Making Sense of Macroeconomics*](https://www.youtube.com/watch?v=OkqtgYdBw-U&list=PLdGcLLmYFpoc).
-
-        - [Making Sense of Macroeconomics](https://www.youtube.com/watch?v=OkqtgYdBw-U&list=PLdGcLLmYFpoc) — podcast series, co-hosted with Chavi Mehta and Wajeeha Hamdani, on *YouTube*
-        - [India's Economic Problems aren't About Currency or Gold: It's About AI](https://www.theindiaforum.in/forum/indias-economic-problems-arent-about-currency-or-gold-its-about-ai) — *The India Forum*, June 2026
-        - [To stem rupee's slide, India should first fix its fragile domestic economy](https://scroll.in/article/1093348/to-stem-rupees-slide-india-should-first-fix-its-fragile-domestic-economy) — *Scroll.in*, June 2026
-        - [India's export-led growth model](https://frontline.thehindu.com/economy/india-export-growth-structural-inequality-dual-economy/article69868430.ece) — *Frontline*, June 2025
-        - [Explained: How US bond market fury stopped Trump's trade war](https://scroll.in/article/1081454/how-us-bond-market-fury-stopped-trumps-trade-war) — *Scroll.in*, April 2025
-        - [On the fall in household savings](https://www.thehindu.com/business/Economy/on-the-fall-in-household-savings/article68092017.ece) — *The Hindu*, April 2024
-        - [Investing in the care economy](https://www.thehindubusinessline.com/opinion/investing-in-the-care-economy/article34238269.ece) — *The Hindu Business Line*, April 2021
-        - [Has economics lost its ability to relate to the real world?](https://www.rte.ie/brainstorm/2019/0516/1049834-has-economics-lost-its-ability-to-relate-to-the-real-world/) — *RTÉ Brainstorm*, May 2019
-        - [Economists and austerity errors](https://www.irishtimes.com/opinion/letters/economists-and-austerity-errors-1.1397745) — *The Irish Times*, May 2013
-        - The tyranny of the credit rating agencies — *LookLeft*, May 2013
-
-        [See all public engagement →](/pub_engagement/)
+        <div class="hbb-latest-deck">
+          <a class="hbb-deck-card hbb-deck-media" href="https://www.techinasia.com/indias-data-center-catchup-leaves-lagging" target="_blank" rel="noopener">
+            <span class="hbb-deck-type">Interview</span>
+            <span class="hbb-deck-title">India's data center boom does little to ease its AI dependence</span>
+            <span class="hbb-deck-meta">Tech in Asia · with Pranav Balakrishnan · Dec 2026</span>
+            <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="hbb-deck-card hbb-deck-article" href="https://www.socialeurope.eu/spain-voted-on-rents-and-the-right-won-on-migration" target="_blank" rel="noopener">
+            <span class="hbb-deck-type">Article</span>
+            <span class="hbb-deck-title">Spain voted on rents and the right won on migration</span>
+            <span class="hbb-deck-meta">Social Europe · Dec 2026</span>
+            <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="hbb-deck-card hbb-deck-blog" href="/post/myth-underlying-economy-ireland/">
+            <span class="hbb-deck-type">Blog</span>
+            <span class="hbb-deck-title">The myth behind the 'underlying' economy in Ireland</span>
+            <span class="hbb-deck-meta">Blog · Dec 2026</span>
+            <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="hbb-deck-card hbb-deck-paper" href="https://www.postkeynesian.net/working-papers/2626/" target="_blank" rel="noopener">
+            <span class="hbb-deck-type">Working paper</span>
+            <span class="hbb-deck-title">Rethinking the Macroeconomics of IP-Hosting Economies: A Stock-Flow Consistent Framework for Ireland</span>
+            <span class="hbb-deck-meta">PKES Working Paper 2626 · Nov 2026</span>
+            <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+        <p class="hbb-deck-more"><a href="/pub_engagement/">Public engagement</a> · <a href="/projects/">Research</a> · <a href="/post/">Blog</a></p>
     design:
       columns: '1'
   # - block: markdown
