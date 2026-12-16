@@ -13,12 +13,12 @@ sections:
     content:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
-      latest_book:
-        label: "New book"
-        title: "Violence Against Women and the Economy: Economic and Social Implications"
-        meta: "with Nata Duvvury and Stacey Scriver · Routledge, 2026"
-        cover: "/uploads/books/vaw_cover.jpg"
-        link: "https://www.routledge.com/Violence-Against-Women-and-the-Economy-Economic-and-Social-Implications/Duvvury-Raghavendran-Scriver/p/book/9781032776897"
+      current_roles:
+        - role: "Director, Higher Diploma in Financial Analysis (DFA)"
+          org: "J.E. Cairnes School of Business & Economics, University of Galway"
+        - role: "Member, Executive Council"
+          org: "European Association for Evolutionary Political Economy (EAEPE)"
+          link: "https://eaepe.org"
       text: ""
       # Show a call-to-action button under your biography? (optional)
       # button:
@@ -42,6 +42,17 @@ sections:
       title: 'Latest'
       text: |-
         <div class="hbb-latest-deck">
+          <a class="hbb-deck-card hbb-deck-book" href="https://www.routledge.com/Violence-Against-Women-and-the-Economy-Economic-and-Social-Implications/Duvvury-Raghavendran-Scriver/p/book/9781032776897" target="_blank" rel="noopener">
+            <img class="hbb-deck-cover" src="/uploads/books/vaw_cover.jpg" alt="Cover of Violence Against Women and the Economy">
+            <span class="hbb-deck-body">
+              <span class="hbb-deck-type">New book</span>
+              <span class="hbb-deck-outlet">Routledge</span>
+              <span class="hbb-deck-meta">2026</span>
+              <span class="hbb-deck-sub">with Nata Duvvury and Stacey Scriver</span>
+              <span class="hbb-deck-title">Violence Against Women and the Economy: Economic and Social Implications</span>
+            </span>
+            <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
+          </a>
           <a class="hbb-deck-card hbb-deck-media" href="https://www.techinasia.com/gift/cb5dd97a106ace32764780b73981321a2df08c0ad5a19c2a413e67b46312488f" target="_blank" rel="noopener">
             <span class="hbb-deck-type">In the Media</span>
             <span class="hbb-deck-outlet">Tech in Asia</span>

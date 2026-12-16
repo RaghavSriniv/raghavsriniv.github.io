@@ -171,16 +171,22 @@
 
   </div>
 
-    {{ with $block.content.latest_book }}
-    <a class="hbb-hero-book" href="{{ .link }}" target="_blank" rel="noopener">
-      <img src="{{ .cover | relURL }}" alt="Cover of {{ .title }}" class="hbb-hero-book-cover">
-      <span class="hbb-hero-book-text">
-        <span class="hbb-hero-book-kicker">{{ .label | default "New book" }}</span>
-        <span class="hbb-hero-book-title">{{ .title }}</span>
-        <span class="hbb-hero-book-meta">{{ .meta }}</span>
-      </span>
-      <span class="hbb-hero-book-arrow" aria-hidden="true">&rarr;</span>
-    </a>
+    {{ with $block.content.current_roles }}
+    <div class="hbb-roles">
+      <div class="section-subheading mb-3">Current Appointments</div>
+      <ul class="hbb-roles-list">
+        {{ range . }}
+        <li class="flex items-start gap-3">
+          {{ partial "functions/get_icon" (dict "name" "briefcase" "attributes" "style=\"\" class='flex-shrink-0 w-5 h-5 me-2 mt-1'") }}
+          <div>
+            <p class="course">{{ if .link }}<a href="{{ .link }}" target="_blank" rel="noopener">{{ .role }}</a>{{ else }}{{ .role }}{{ end }}</p>
+            <p class="text-sm">{{ .org }}</p>
+          </div>
+        </li>
+        {{ end }}
+      </ul>
+      <a class="hbb-roles-more" href="{{ "leadership/" | relURL }}">Leadership &amp; service record &rarr;</a>
+    </div>
     {{ end }}
 
 </div>
