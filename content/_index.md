@@ -65,7 +65,7 @@ sections:
             <span class="hbb-deck-outlet">Tech in Asia</span>
             <span class="hbb-deck-meta">December 2026</span>
             <span class="hbb-deck-sub">Interview with Pranav Balakrishnan</span>
-            <span class="hbb-deck-title">India's data center boom does little to ease its AI dependence</span>
+            <span class="hbb-deck-quote">&ldquo;Every API call, cloud subscription, and software license that Indian firms and government departments pay for is a payment abroad, and this bill grows as AI spreads through the economy.&rdquo;</span>
             <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="hbb-deck-card hbb-deck-article" href="https://www.socialeurope.eu/spain-voted-on-rents-and-the-right-won-on-migration" target="_blank" rel="noopener">
