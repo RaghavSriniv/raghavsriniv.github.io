@@ -14,11 +14,17 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
       current_roles:
-        - role: "Director, Higher Diploma in Financial Analysis (DFA)"
-          org: "J.E. Cairnes School of Business & Economics, University of Galway"
-        - role: "Member, Executive Council"
-          org: "European Association for Evolutionary Political Economy (EAEPE)"
-          link: "https://eaepe.org"
+        internal:
+          - role: "Director, Higher Diploma in Financial Analysis (DFA)"
+            org: "J.E. Cairnes School of Business & Economics, University of Galway"
+          - role: "Member, Executive Committee, B.Sc. Financial Mathematics and Economics"
+            org: "University of Galway"
+        external:
+          - role: "Member, Executive Council"
+            org: "European Association for Evolutionary Political Economy (EAEPE)"
+            link: "https://eaepe.org"
+          - role: "Founder and Member, Executive Committee"
+            org: "Development Macroeconomics Research Network (DevMac), India"
       text: ""
       # Show a call-to-action button under your biography? (optional)
       # button:
@@ -50,6 +56,7 @@ sections:
               <span class="hbb-deck-meta">2026</span>
               <span class="hbb-deck-sub">with Nata Duvvury and Stacey Scriver</span>
               <span class="hbb-deck-title">Violence Against Women and the Economy: Economic and Social Implications</span>
+              <span class="hbb-deck-quote">&ldquo;A comprehensive volume on how violence against women impacts countries' economies and hinders development.&rdquo;<span class="hbb-deck-quote-by">Silvana Tapia Tapia, Birmingham Law School</span></span>
             </span>
             <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -80,6 +87,8 @@ sections:
             <span class="hbb-deck-outlet">Post-Keynesian Economics Society</span>
             <span class="hbb-deck-meta">PKES Working Paper 2626 · November 2026</span>
             <span class="hbb-deck-title">Rethinking the Macroeconomics of IP-Hosting Economies: A Stock-Flow Consistent Framework for Ireland</span>
+            <span class="hbb-deck-quote">An IP-hosting economy can show the same multinational net worth as a conventional host, yet its foreign-financed IP assets raise national income and saving without raising residents' wealth.</span>
+            <span class="hbb-deck-tags"><span class="hbb-deck-tag">Stock-flow consistent</span><span class="hbb-deck-tag">Multinationals</span><span class="hbb-deck-tag">Intellectual property</span><span class="hbb-deck-tag">GNI*</span><span class="hbb-deck-tag">Ireland</span></span>
             <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
           </a>
         </div>

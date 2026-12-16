@@ -14,6 +14,8 @@ draft: false
 <ul class="hbb-clist">
   <li><span class="hbb-clist-title">Director, Higher Diploma in Financial Analysis (DFA)</span>
     <span class="hbb-clist-sub">J.E. Cairnes School of Business &amp; Economics, University of Galway</span></li>
+  <li><span class="hbb-clist-title">Member, Executive Committee, B.Sc. Financial Mathematics and Economics</span>
+    <span class="hbb-clist-sub">University of Galway</span></li>
   <li><span class="hbb-clist-title">Member, Executive Council</span>
     <span class="hbb-clist-sub"><a href="https://eaepe.org" target="_blank" rel="noopener">European Association for Evolutionary Political Economy (EAEPE)</a></span></li>
   <li><span class="hbb-clist-title">Lead researcher, Economics Working Group</span>
