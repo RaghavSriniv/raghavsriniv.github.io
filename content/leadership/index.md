@@ -60,7 +60,7 @@ draft: false
 ### International networks and professional service
 
 <ul class="hbb-clist">
-  <li><span class="hbb-clist-title">Founding Member and Executive Committee</span>
+  <li><span class="hbb-clist-title">Executive Committee</span>
     <span class="hbb-clist-sub">Development Macroeconomics Research Network (DevMac), India</span></li>
   <li><span class="hbb-clist-title">Management Committee, COST Action KNOWeSCAPE</span>
     <span class="hbb-clist-sub">"Economy as an evolving complex adaptive system" · 2013–17</span></li>

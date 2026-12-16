@@ -23,7 +23,7 @@ sections:
           - role: "Executive Council"
             org: "European Association for Evolutionary Political Economy (EAEPE)"
             link: "https://eaepe.org"
-          - role: "Founding Member and Executive Committee"
+          - role: "Executive Committee"
             org: "Development Macroeconomics Research Network (DevMac), India"
       text: ""
       # Show a call-to-action button under your biography? (optional)
