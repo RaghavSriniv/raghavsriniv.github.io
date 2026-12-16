@@ -17,13 +17,13 @@ sections:
         internal:
           - role: "Director, Higher Diploma in Financial Analysis (DFA)"
             org: "J.E. Cairnes School of Business & Economics, University of Galway"
-          - role: "Member, Executive Committee, B.Sc. Financial Mathematics and Economics"
+          - role: "Executive Committee, B.Sc. Financial Mathematics and Economics"
             org: "University of Galway"
         external:
-          - role: "Member, Executive Council"
+          - role: "Executive Council"
             org: "European Association for Evolutionary Political Economy (EAEPE)"
             link: "https://eaepe.org"
-          - role: "Founder and Member, Executive Committee"
+          - role: "Founding Member and Executive Committee"
             org: "Development Macroeconomics Research Network (DevMac), India"
       text: ""
       # Show a call-to-action button under your biography? (optional)
