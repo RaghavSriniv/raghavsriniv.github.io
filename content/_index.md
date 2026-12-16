@@ -43,27 +43,32 @@ sections:
       text: |-
         <div class="hbb-latest-deck">
           <a class="hbb-deck-card hbb-deck-media" href="https://www.techinasia.com/indias-data-center-catchup-leaves-lagging" target="_blank" rel="noopener">
-            <span class="hbb-deck-type">Interview</span>
+            <span class="hbb-deck-type">In the Media</span>
+            <span class="hbb-deck-outlet">Tech in Asia</span>
+            <span class="hbb-deck-meta">December 2026</span>
+            <span class="hbb-deck-sub">Interview with Pranav Balakrishnan</span>
             <span class="hbb-deck-title">India's data center boom does little to ease its AI dependence</span>
-            <span class="hbb-deck-meta">Tech in Asia · with Pranav Balakrishnan · Dec 2026</span>
             <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="hbb-deck-card hbb-deck-article" href="https://www.socialeurope.eu/spain-voted-on-rents-and-the-right-won-on-migration" target="_blank" rel="noopener">
-            <span class="hbb-deck-type">Article</span>
+            <span class="hbb-deck-type">Commentary</span>
+            <span class="hbb-deck-outlet">Social Europe</span>
+            <span class="hbb-deck-meta">December 2026</span>
             <span class="hbb-deck-title">Spain voted on rents and the right won on migration</span>
-            <span class="hbb-deck-meta">Social Europe · Dec 2026</span>
             <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="hbb-deck-card hbb-deck-blog" href="/post/myth-underlying-economy-ireland/">
             <span class="hbb-deck-type">Blog</span>
+            <span class="hbb-deck-outlet">Personal Blog</span>
+            <span class="hbb-deck-meta">December 2026</span>
             <span class="hbb-deck-title">The myth behind the 'underlying' economy in Ireland</span>
-            <span class="hbb-deck-meta">Blog · Dec 2026</span>
             <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="hbb-deck-card hbb-deck-paper" href="https://www.postkeynesian.net/working-papers/2626/" target="_blank" rel="noopener">
             <span class="hbb-deck-type">Working paper</span>
+            <span class="hbb-deck-outlet">Post-Keynesian Economics Society</span>
+            <span class="hbb-deck-meta">PKES Working Paper 2626 · November 2026</span>
             <span class="hbb-deck-title">Rethinking the Macroeconomics of IP-Hosting Economies: A Stock-Flow Consistent Framework for Ireland</span>
-            <span class="hbb-deck-meta">PKES Working Paper 2626 · Nov 2026</span>
             <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
           </a>
         </div>
