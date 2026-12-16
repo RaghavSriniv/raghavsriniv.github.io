@@ -73,6 +73,7 @@ sections:
             <span class="hbb-deck-outlet">Social Europe</span>
             <span class="hbb-deck-meta">December 2026</span>
             <span class="hbb-deck-title">Spain voted on rents and the right won on migration</span>
+            <span class="hbb-deck-quote">&ldquo;A crisis about who owns homes became a quarrel about who deserves one.&rdquo;</span>
             <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="hbb-deck-card hbb-deck-blog" href="/post/myth-underlying-economy-ireland/">
