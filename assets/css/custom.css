@@ -446,3 +446,19 @@
 .hbb-deck-sub { margin-top: 0.35rem; font-size: 0.85rem; font-weight: 600; font-style: italic; color: var(--deck-accent); }
 .hbb-deck-outlet { margin-top: 0.5rem; font-size: 1.15rem; font-weight: 700; line-height: 1.25; color: rgb(17, 24, 39); }
 .dark .hbb-deck-outlet { color: #fff; }
+
+/* Public Engagement: roomier middle column with smaller list text */
+.pub-engage-main .pub-list-item {
+  font-size: 0.95rem !important;
+  line-height: 1.65 !important;
+  margin-bottom: 1.6rem !important;
+}
+.pub-engage-main h2, .pub-engage-main h3 {
+  font-size: 1.2rem !important;
+  margin-top: 2.5rem !important;
+  margin-bottom: 1.25rem !important;
+}
+.pub-engage-main .hbb-list-tight { margin-top: 0.75rem; }
+@media (min-width: 768px) {
+  .content.hbb-flex-cols:has(.pub-engage-main) { gap: 3.5rem; }
+}
