@@ -72,7 +72,7 @@ sections:
             <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>
           </a>
         </div>
-        <p class="hbb-deck-more"><a href="/pub_engagement/">Public engagement</a> · <a href="/projects/">Research</a> · <a href="/post/">Blog</a></p>
+        <p class="hbb-deck-more"><a href="/pub_engagement/">Beyond Academia</a> · <a href="/projects/">Research</a> · <a href="/post/">Blog</a></p>
     design:
       columns: '1'
   # - block: markdown

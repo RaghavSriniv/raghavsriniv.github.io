@@ -1,5 +1,5 @@
 ---
-title: Public Engagement
+title: "Beyond Academia: Media & Talks"
 # summary: Here you'll find all links to all the resources for the course!
 date: 2025-08-24
 # type: docs
