@@ -67,8 +67,8 @@ draft: false
 ### Networks and professional service
 
 <ul class="hbb-clist">
-  <li><span class="hbb-clist-title">Founder, Development Macroeconomics Research Network (India)</span>
-    <span class="hbb-clist-sub">DevMac</span></li>
+  <li><span class="hbb-clist-title">Founder and Member, Executive Committee</span>
+    <span class="hbb-clist-sub">Development Macroeconomics Research Network (DevMac), India</span></li>
   <li><span class="hbb-clist-title">Management Committee, COST Action KNOWeSCAPE</span>
     <span class="hbb-clist-sub">"Economy as an evolving complex adaptive system" · 2013–17</span></li>
   <li><span class="hbb-clist-title">Referee</span>
