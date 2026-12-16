@@ -85,9 +85,9 @@ sections:
           </a>
           <a class="hbb-deck-card hbb-deck-paper" href="https://www.postkeynesian.net/working-papers/2626/" target="_blank" rel="noopener">
             <span class="hbb-deck-type">Working paper</span>
-            <span class="hbb-deck-outlet">Post-Keynesian Economics Society</span>
-            <span class="hbb-deck-meta">PKES Working Paper 2626 · November 2026</span>
-            <span class="hbb-deck-title">Rethinking the Macroeconomics of IP-Hosting Economies: A Stock-Flow Consistent Framework for Ireland</span>
+            <span class="hbb-deck-outlet hbb-deck-paper-title">Rethinking the Macroeconomics of IP-Hosting Economies: A Stock-Flow Consistent Framework for Ireland</span>
+            <span class="hbb-deck-paper-series">Post-Keynesian Economics Society Working Paper 2626</span>
+            <span class="hbb-deck-meta">November 2026</span>
             <span class="hbb-deck-quote">An IP-hosting economy can show the same multinational net worth as a conventional host, yet its foreign-financed IP assets raise national income and saving without raising residents' wealth.</span>
             <span class="hbb-deck-tags"><span class="hbb-deck-tag">Stock-flow consistent</span><span class="hbb-deck-tag">Multinationals</span><span class="hbb-deck-tag">Intellectual property</span><span class="hbb-deck-tag">GNI*</span><span class="hbb-deck-tag">Ireland</span></span>
             <span class="hbb-deck-arrow" aria-hidden="true">&rarr;</span>

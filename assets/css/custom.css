@@ -480,3 +480,7 @@
 .dark .hbb-deck-tag { background: rgba(190, 24, 93, 0.18); }
 .hbb-roles-col { display: flex; flex-direction: column; gap: 0.6rem; margin: 0; padding: 0; list-style: none; }
 @media (min-width: 900px) { .hbb-latest-deck .hbb-deck-book { flex-direction: column; } }
+
+/* Latest: working paper card - paper title on top, series below */
+.hbb-latest-deck .hbb-deck-paper .hbb-deck-paper-title { font-size: 1.2rem; line-height: 1.3; }
+.hbb-deck-paper-series { margin-top: 0.5rem; font-size: 0.9rem; font-weight: 600; color: var(--deck-accent); }
