@@ -42,7 +42,7 @@ sections:
       title: 'Latest'
       text: |-
         <div class="hbb-latest-deck">
-          <a class="hbb-deck-card hbb-deck-media" href="https://www.techinasia.com/indias-data-center-catchup-leaves-lagging" target="_blank" rel="noopener">
+          <a class="hbb-deck-card hbb-deck-media" href="https://www.techinasia.com/gift/cb5dd97a106ace32764780b73981321a2df08c0ad5a19c2a413e67b46312488f" target="_blank" rel="noopener">
             <span class="hbb-deck-type">In the Media</span>
             <span class="hbb-deck-outlet">Tech in Asia</span>
             <span class="hbb-deck-meta">December 2026</span>

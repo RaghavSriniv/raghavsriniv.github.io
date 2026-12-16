@@ -19,6 +19,10 @@ params:
   side_images:
     title: "Featured Publications"
     images:
+      - image: tech_in_asia.jpg
+        name: "Tech in Asia"
+        date: "Dec 2026"
+        link: "https://www.techinasia.com/gift/cb5dd97a106ace32764780b73981321a2df08c0ad5a19c2a413e67b46312488f"
       - image: social_europe.jpg
         name: "Social Europe"
         date: "Dec 2026"
